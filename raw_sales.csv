@@ -1,0 +1,526 @@
+order_id,order_date,city,product,quantity,unit_price
+1,13/01/2026,Alexandria,Keyboard,2.0,350
+2,2026-12-13,giza,Keyboard,1.0,350
+3,2026-04-22,Cairo, Keyboard ,2.0,350
+4,23/04/2026, alexandria,Headset,,650
+5,24/12/2026,Giza,mouse,2.0,200
+6,2026-06-22,cairo ,mouse,1.0,200
+7,26/06/2026,Cairo, Monitor ,4.0,4200
+8,2026-07-13, alexandria, Keyboard ,5.0,350
+9,2026-10-23,cairo ,Monitor,-1.0,4200
+10,2026-05-29,Alexandria,Mouse,4.0,200
+11,21/08/2026,CAIRO,monitor,3.0,4200
+12,10/12/2026,cairo , Mouse ,-1.0,200
+13,2026-10-01,CAIRO,mouse,4.0,200
+14,2026-11-24,Giza,Monitor,2.0,4200
+15,11/06/2026, alexandria,Keyboard,2.0,350
+16,19/04/2026,giza, Monitor ,4.0,4200
+17,2026-05-16,Alexandria, Mouse ,5.0,200
+18,27/10/2026,giza,monitor,2.0,4200
+19,18/09/2026,cairo ,Mouse,,200
+20,2026-03-20,giza, Keyboard ,1.0,350
+21,15/07/2026, alexandria, Headset ,,650
+22,2026-12-15, alexandria, Keyboard ,3.0,350
+23,31/05/2026,CAIRO,keyboard,1.0,350
+24,2026-09-14,cairo , Monitor ,3.0,4200
+25,20/03/2026,CAIRO, Mouse ,,200
+26,03/11/2026,,Keyboard,1.0,350
+27,2026-06-07,Cairo,Monitor,5.0,4200
+28,13/02/2026,cairo , Keyboard ,,350
+29,07/03/2026,CAIRO,mouse,5.0,200
+30,2026-04-19, alexandria,headset,-1.0,650
+31,13/08/2026,cairo ,Monitor,2.0,4200
+32,2026-06-23,Alexandria, Keyboard ,2.0,350
+33,2026-02-06,Alexandria,Keyboard,1.0,350
+34,2026-02-06, alexandria, Monitor ,4.0,4200
+35,2026-10-04,,Mouse,,200
+36,2026-07-28,cairo ,Headset,-1.0,650
+37,01/07/2026,giza,headset,,650
+38,2026-12-11,Cairo,keyboard,-1.0,350
+39,2026-02-25,Alexandria,Monitor,5.0,4200
+40,13/03/2026,CAIRO,headset,4.0,650
+41,08/02/2026,cairo ,Mouse,-1.0,200
+42,2026-02-17,CAIRO,keyboard,4.0,350
+43,20/04/2026,Cairo,Headset,4.0,650
+44,19/07/2026,,keyboard,4.0,350
+45,2026-03-21, alexandria,Headset,1.0,650
+46,2026-06-10,Cairo, Keyboard ,4.0,350
+47,2026-01-30,CAIRO,Mouse,5.0,200
+48,2026-12-12,giza,Keyboard,5.0,350
+49,2026-10-24,cairo ,mouse,-1.0,200
+50,2026-05-14,Giza,Monitor,3.0,4200
+51,09/03/2026,,headset,,650
+52,05/01/2026,cairo ,Keyboard,5.0,350
+53,17/09/2026,CAIRO,mouse,1.0,200
+54,09/07/2026,CAIRO,mouse,,200
+55,2026-11-10, alexandria, Monitor ,1.0,4200
+56,2026-05-16,cairo , Mouse ,5.0,200
+57,20/05/2026,Alexandria, Mouse ,3.0,200
+58,18/12/2026,,mouse,,200
+59,17/02/2026, alexandria,Keyboard,1.0,350
+60,08/03/2026,CAIRO, Monitor ,4.0,4200
+61,2026-10-15,cairo ,Headset,-1.0,650
+62,2026-10-07,Giza, Mouse ,5.0,200
+63,2026-08-09,Cairo,mouse,3.0,200
+64,2026-07-03,Alexandria, Keyboard ,1.0,350
+65,14/10/2026,CAIRO,Monitor,,4200
+66,01/04/2026,Cairo,Mouse,-1.0,200
+67,2026-07-30, alexandria,Monitor,,4200
+68,2026-07-15,,Keyboard,2.0,350
+69,29/06/2026,Alexandria,Headset,1.0,650
+70,24/07/2026, alexandria,Mouse,,200
+71,29/06/2026,Giza,Monitor,1.0,4200
+72,02/04/2026,Cairo,Monitor,5.0,4200
+73,26/06/2026,giza, Headset ,5.0,650
+74,2026-07-17, alexandria,Keyboard,-1.0,350
+75,2026-01-01,Giza,headset,1.0,650
+76,16/11/2026,cairo , Monitor ,3.0,4200
+77,08/12/2026,Giza,monitor,-1.0,4200
+78,2026-10-11,Alexandria,monitor,-1.0,4200
+79,2026-12-13, alexandria,headset,5.0,650
+80,05/06/2026,Alexandria,keyboard,,350
+81,27/08/2026,, Monitor ,2.0,4200
+82,2026-03-28, alexandria, Headset ,-1.0,650
+83,2026-02-17, alexandria,Monitor,,4200
+84,2026-03-17,Cairo,Mouse,4.0,200
+85,22/08/2026,Alexandria, Keyboard ,-1.0,350
+86,11/09/2026,Alexandria,Headset,-1.0,650
+87,24/02/2026,Alexandria,Keyboard,,350
+88,2026-01-26,cairo ,headset,2.0,650
+89,08/12/2026,, Headset ,,650
+90,08/10/2026,CAIRO, Headset ,,650
+91,19/08/2026,Alexandria, Headset ,3.0,650
+92,2026-11-17, alexandria,headset,1.0,650
+93,01/05/2026,Giza,monitor,5.0,4200
+94,2026-03-12,Alexandria,keyboard,-1.0,350
+95,2026-12-28,cairo ,mouse,4.0,200
+96,05/10/2026,giza,Monitor,2.0,4200
+97,2026-07-19,giza,headset,1.0,650
+98,02/06/2026,giza, Monitor ,-1.0,4200
+99,2026-09-07, alexandria,mouse,4.0,200
+100,19/07/2026,giza, Keyboard ,2.0,350
+101,2026-03-07,giza, Headset ,5.0,650
+102,12/02/2026,CAIRO,keyboard,2.0,350
+103,14/05/2026,Giza,Keyboard,4.0,350
+104,22/06/2026, alexandria,monitor,3.0,4200
+105,2026-08-29,Cairo,keyboard,2.0,350
+106,2026-11-30,Cairo,Keyboard,2.0,350
+107,2026-11-15,Alexandria,Keyboard,4.0,350
+108,2026-10-16,, Keyboard ,3.0,350
+109,2026-03-27,CAIRO,monitor,1.0,4200
+110,09/06/2026,giza, Keyboard ,2.0,350
+111,2026-10-31,cairo , Keyboard ,,350
+112,2026-12-17,Cairo,monitor,5.0,4200
+113,05/12/2026,cairo , Headset ,-1.0,650
+114,07/01/2026,,Monitor,4.0,4200
+115,22/11/2026,CAIRO,monitor,2.0,4200
+116,12/11/2026,,monitor,,4200
+117,2026-06-15,cairo ,monitor,4.0,4200
+118,26/08/2026,Giza,Mouse,4.0,200
+119,04/04/2026,Alexandria,monitor,,4200
+120,24/06/2026, alexandria, Monitor ,1.0,4200
+121,2026-02-13,giza,mouse,5.0,200
+122,20/12/2026,,mouse,,200
+123,17/02/2026,Alexandria,keyboard,-1.0,350
+124,06/06/2026,, Mouse ,5.0,200
+125,06/08/2026,Giza, Monitor ,4.0,4200
+126,06/06/2026,Alexandria,Monitor,-1.0,4200
+127,2026-06-11,CAIRO,Mouse,2.0,200
+128,22/05/2026,cairo ,Headset,3.0,650
+129,2026-07-04, alexandria,Mouse,-1.0,200
+130,2026-05-21,Cairo, Mouse ,3.0,200
+131,23/11/2026,cairo ,Mouse,5.0,200
+132,29/08/2026,,monitor,2.0,4200
+133,10/05/2026,cairo ,Keyboard,4.0,350
+134,2026-02-07,CAIRO,Headset,,650
+135,2026-02-13,cairo , Monitor ,,4200
+136,2026-11-07,giza,headset,4.0,650
+137,29/10/2026, alexandria, Monitor ,5.0,4200
+138,2026-11-09,Alexandria, Keyboard ,2.0,350
+139,2026-12-05,CAIRO,Monitor,2.0,4200
+140,2026-03-22,giza,keyboard,-1.0,350
+141,2026-05-30,Alexandria,headset,-1.0,650
+142,26/12/2026,cairo , Monitor ,2.0,4200
+143,2026-11-17,giza,Monitor,5.0,4200
+144,2026-11-28, alexandria,Mouse,1.0,200
+145,26/03/2026, alexandria,keyboard,1.0,350
+146,19/12/2026,giza,headset,5.0,650
+147,2026-08-13,Cairo,headset,-1.0,650
+148,06/11/2026,Cairo,Monitor,2.0,4200
+149,11/12/2026,Cairo,Keyboard,4.0,350
+150,2026-05-23,giza, Headset ,,650
+151,16/02/2026,Giza,headset,3.0,650
+152,2026-12-10,CAIRO,monitor,4.0,4200
+153,28/05/2026,Cairo,headset,1.0,650
+154,10/05/2026,cairo ,monitor,,4200
+155,03/12/2026,giza,Keyboard,2.0,350
+156,15/11/2026,,Monitor,2.0,4200
+157,2026-10-09, alexandria,monitor,-1.0,4200
+158,2026-03-04,Alexandria, Headset ,2.0,650
+159,2026-10-10,giza,Monitor,2.0,4200
+160,2026-08-25,CAIRO,keyboard,-1.0,350
+161,18/09/2026,giza,monitor,4.0,4200
+162,2026-08-22,giza,Mouse,5.0,200
+163,05/02/2026,giza,mouse,,200
+164,02/01/2026, alexandria, Monitor ,5.0,4200
+165,18/03/2026,,headset,3.0,650
+166,22/08/2026,Alexandria, Headset ,2.0,650
+167,30/04/2026,Cairo,headset,-1.0,650
+168,28/12/2026,giza, Headset ,,650
+169,2026-09-11,CAIRO, Mouse ,5.0,200
+170,21/02/2026,cairo , Monitor ,4.0,4200
+171,15/03/2026,CAIRO,Keyboard,4.0,350
+172,23/06/2026,cairo ,monitor,,4200
+173,12/06/2026,Cairo, Headset ,1.0,650
+174,20/11/2026,Alexandria, Mouse ,1.0,200
+175,2026-02-20,,Headset,-1.0,650
+176,2026-01-15,Giza,Monitor,3.0,4200
+177,11/07/2026,CAIRO,Monitor,5.0,4200
+178,2026-10-17,CAIRO,Headset,1.0,650
+179,2026-11-14,, Headset ,2.0,650
+180,25/08/2026,,mouse,-1.0,200
+181,27/08/2026,CAIRO,Keyboard,4.0,350
+182,28/10/2026,giza, Monitor ,3.0,4200
+183,2026-06-04,giza,headset,1.0,650
+184,15/07/2026, alexandria, Mouse ,3.0,200
+185,04/12/2026, alexandria,Keyboard,5.0,350
+186,07/11/2026, alexandria,Keyboard,5.0,350
+187,2026-04-23, alexandria, Monitor ,,4200
+188,2026-11-18,Cairo,mouse,,200
+189,18/01/2026,CAIRO,Headset,3.0,650
+190,2026-08-01,Alexandria,Monitor,,4200
+191,29/09/2026,CAIRO,monitor,,4200
+192,01/06/2026,cairo ,headset,1.0,650
+193,26/04/2026,Giza,Mouse,,200
+194,08/01/2026,cairo ,headset,3.0,650
+195,27/10/2026,Giza,Monitor,-1.0,4200
+196,2026-08-30,Giza, Mouse ,2.0,200
+197,22/11/2026, alexandria, Keyboard ,4.0,350
+198,2026-03-13,Cairo,keyboard,4.0,350
+199,2026-02-19,CAIRO,keyboard,4.0,350
+200,10/12/2026,CAIRO,monitor,-1.0,4200
+201,08/09/2026, alexandria,Keyboard,-1.0,350
+202,22/04/2026,,Monitor,,4200
+203,20/02/2026,Giza,Monitor,4.0,4200
+204,2026-04-08,,Monitor,-1.0,4200
+205,2026-11-25,Cairo,mouse,2.0,200
+206,2026-10-17,cairo , Mouse ,2.0,200
+207,30/04/2026,CAIRO, Mouse ,1.0,200
+208,2026-03-16, alexandria,Monitor,1.0,4200
+209,2026-03-09,Giza,Keyboard,5.0,350
+210,2026-01-09, alexandria,Monitor,2.0,4200
+211,2026-09-27,cairo ,headset,4.0,650
+212,2026-09-20,, Monitor ,2.0,4200
+213,04/12/2026,, Keyboard ,1.0,350
+214,03/09/2026,giza, Keyboard ,1.0,350
+215,31/12/2026,cairo ,Headset,3.0,650
+216,2026-02-03, alexandria, Mouse ,-1.0,200
+217,15/07/2026,, Monitor ,5.0,4200
+218,2026-02-20,Alexandria,headset,4.0,650
+219,31/07/2026,,mouse,4.0,200
+220,10/06/2026,Giza, Keyboard ,3.0,350
+221,20/03/2026,cairo ,Monitor,,4200
+222,17/02/2026,cairo , Keyboard ,-1.0,350
+223,2026-03-08,Giza, Monitor ,1.0,4200
+224,01/07/2026,Cairo,headset,5.0,650
+225,2026-06-30,Alexandria,Monitor,-1.0,4200
+226,2026-04-25,Giza, Headset ,3.0,650
+227,2026-05-23,giza, Keyboard ,,350
+228,08/11/2026,Cairo,Keyboard,3.0,350
+229,23/06/2026,Cairo,Monitor,,4200
+230,17/10/2026,cairo ,Mouse,-1.0,200
+231,2026-02-16,giza,keyboard,4.0,350
+232,22/03/2026, alexandria, Monitor ,3.0,4200
+233,2026-01-27,CAIRO, Keyboard ,1.0,350
+234,20/05/2026,giza,keyboard,5.0,350
+235,01/08/2026,Alexandria, Headset ,1.0,650
+236,2026-08-09, alexandria, Monitor ,-1.0,4200
+237,27/09/2026,Cairo,Headset,4.0,650
+238,2026-01-04, alexandria,Keyboard,,350
+239,11/05/2026,Giza,Mouse,1.0,200
+240,2026-08-09,CAIRO,headset,5.0,650
+241,14/09/2026,cairo ,mouse,,200
+242,2026-08-12,,Keyboard,,350
+243,22/10/2026,giza, Monitor ,-1.0,4200
+244,2026-05-29,giza,Headset,3.0,650
+245,13/11/2026,Giza,Mouse,4.0,200
+246,05/05/2026,giza, Keyboard ,1.0,350
+247,08/06/2026,Alexandria,headset,,650
+248,2026-02-09,Alexandria,mouse,3.0,200
+249,2026-05-01,CAIRO,mouse,2.0,200
+250,2026-11-05,cairo ,Mouse,,200
+251,26/08/2026,Giza, Headset ,3.0,650
+252,2026-08-14,,mouse,-1.0,200
+253,2026-05-21,Giza, Monitor ,1.0,4200
+254,25/08/2026,Cairo,Monitor,3.0,4200
+255,2026-02-09,giza,monitor,5.0,4200
+256,2026-08-19,Giza, Keyboard ,4.0,350
+257,01/02/2026,cairo ,mouse,-1.0,200
+258,2026-09-16,Cairo,Keyboard,-1.0,350
+259,2026-08-13,Giza,headset,3.0,650
+260,29/07/2026,Cairo, Headset ,-1.0,650
+261,03/02/2026,cairo , Monitor ,-1.0,4200
+262,26/05/2026,CAIRO,headset,1.0,650
+263,29/06/2026,giza,Mouse,5.0,200
+264,08/06/2026,Giza,Keyboard,-1.0,350
+265,27/11/2026,Giza,Keyboard,3.0,350
+266,2026-04-03,Giza,monitor,2.0,4200
+267,2026-03-12,cairo ,mouse,,200
+268,2026-09-17,Giza, Keyboard ,2.0,350
+269,2026-03-20,CAIRO, Headset ,,650
+270,2026-08-13,giza,mouse,-1.0,200
+271,16/08/2026,,Mouse,5.0,200
+272,08/06/2026,Alexandria,mouse,-1.0,200
+273,25/08/2026,giza, Headset ,5.0,650
+274,2026-03-24,CAIRO,headset,1.0,650
+275,2026-07-10,cairo ,headset,1.0,650
+276,20/05/2026,CAIRO,mouse,1.0,200
+277,19/08/2026,Cairo,mouse,1.0,200
+278,15/09/2026,Alexandria,headset,1.0,650
+279,2026-04-25,Giza,Monitor,,4200
+280,2026-03-16,Cairo,monitor,,4200
+281,2026-12-23,,headset,5.0,650
+282,2026-02-10, alexandria,Keyboard,,350
+283,08/10/2026,cairo ,mouse,2.0,200
+284,2026-03-04,Alexandria,monitor,-1.0,4200
+285,2026-02-02,, Headset ,5.0,650
+286,2026-11-20,CAIRO,keyboard,4.0,350
+287,11/11/2026,Alexandria, Keyboard ,4.0,350
+288,2026-12-07,Giza,Mouse,5.0,200
+289,19/07/2026,Cairo, Keyboard ,4.0,350
+290,2026-05-10,Giza,Monitor,3.0,4200
+291,2026-12-03,Giza,Mouse,1.0,200
+292,07/10/2026,CAIRO, Monitor ,4.0,4200
+293,2026-11-20,CAIRO,Headset,-1.0,650
+294,19/01/2026,Alexandria,Headset,,650
+295,22/01/2026, alexandria, Mouse ,4.0,200
+296,2026-05-10,Alexandria,headset,3.0,650
+297,02/12/2026, alexandria,Keyboard,,350
+298,12/08/2026,,monitor,3.0,4200
+299,12/09/2026,Giza, Mouse ,3.0,200
+300,2026-08-06,giza, Keyboard ,,350
+301,07/10/2026,Giza,Mouse,1.0,200
+302,05/12/2026, alexandria,monitor,5.0,4200
+303,27/03/2026,Giza,headset,1.0,650
+304,11/11/2026, alexandria, Monitor ,,4200
+305,08/02/2026,Giza, Keyboard ,,350
+306,2026-01-16,,Mouse,2.0,200
+307,01/05/2026,Giza,keyboard,5.0,350
+308,2026-11-06,,keyboard,3.0,350
+309,2026-02-09,Giza,headset,3.0,650
+310,2026-05-08,Cairo, Monitor ,2.0,4200
+311,23/09/2026,cairo ,headset,,650
+312,27/12/2026,Alexandria, Monitor ,3.0,4200
+313,2026-04-13,CAIRO,Headset,4.0,650
+314,2026-08-16,Giza, Mouse ,3.0,200
+315,09/10/2026, alexandria,Keyboard,-1.0,350
+316,2026-07-05,cairo ,Mouse,,200
+317,02/05/2026,Cairo,mouse,5.0,200
+318,2026-08-28,cairo ,Monitor,3.0,4200
+319,03/09/2026,giza, Headset ,1.0,650
+320,2026-06-12,,mouse,-1.0,200
+321,2026-03-07,CAIRO,monitor,5.0,4200
+322,2026-03-05, alexandria,Keyboard,2.0,350
+323,2026-12-30,Giza, Monitor ,3.0,4200
+324,2026-05-09, alexandria,Keyboard,-1.0,350
+325,2026-11-11,CAIRO, Monitor ,5.0,4200
+326,29/03/2026,Cairo,Mouse,1.0,200
+327,25/11/2026,Alexandria, Keyboard ,4.0,350
+328,12/09/2026, alexandria,keyboard,2.0,350
+329,02/06/2026,cairo , Headset ,1.0,650
+330,14/08/2026,,mouse,2.0,200
+331,2026-11-07,Giza, Monitor ,3.0,4200
+332,2026-07-24,Giza, Monitor ,5.0,4200
+333,2026-06-13,,Keyboard,3.0,350
+334,2026-05-07,cairo ,Headset,3.0,650
+335,12/11/2026,Alexandria,Headset,,650
+336,23/10/2026,Alexandria,Monitor,4.0,4200
+337,13/09/2026,,Headset,1.0,650
+338,16/09/2026,Alexandria,Headset,5.0,650
+339,2026-01-25, alexandria,monitor,5.0,4200
+340,2026-05-27,cairo ,headset,2.0,650
+341,07/07/2026,Giza,Monitor,4.0,4200
+342,2026-10-19,Giza, Keyboard ,3.0,350
+343,17/07/2026, alexandria, Keyboard ,-1.0,350
+344,2026-03-07,giza,keyboard,,350
+345,13/10/2026,CAIRO,Monitor,5.0,4200
+346,2026-09-14,Cairo,Headset,2.0,650
+347,31/08/2026,CAIRO, Monitor ,5.0,4200
+348,17/06/2026,CAIRO,mouse,5.0,200
+349,31/10/2026,, Monitor ,5.0,4200
+350,2026-09-01,Giza,monitor,-1.0,4200
+351,02/08/2026,Cairo, Keyboard ,4.0,350
+352,2026-12-02,Cairo, Monitor ,4.0,4200
+353,26/09/2026,CAIRO, Mouse ,2.0,200
+354,2026-10-21,Alexandria,Keyboard,4.0,350
+355,2026-08-03,giza, Monitor ,2.0,4200
+356,14/09/2026,Cairo, Headset ,2.0,650
+357,15/10/2026,, Mouse ,4.0,200
+358,30/03/2026,Giza, Monitor ,3.0,4200
+359,09/11/2026,Alexandria,Monitor,3.0,4200
+360,26/04/2026, alexandria, Monitor ,2.0,4200
+361,12/06/2026,Giza, Headset ,,650
+362,2026-05-28,giza,monitor,,4200
+363,16/03/2026,Cairo,monitor,-1.0,4200
+364,27/06/2026, alexandria, Keyboard ,4.0,350
+365,14/04/2026, alexandria,Mouse,1.0,200
+366,2026-05-05,Alexandria, Mouse ,2.0,200
+367,21/02/2026,Giza, Keyboard ,4.0,350
+368,2026-12-15,Cairo, Keyboard ,2.0,350
+369,01/12/2026,, Headset ,2.0,650
+370,14/06/2026,Cairo,Monitor,-1.0,4200
+371,2026-10-01,CAIRO,mouse,,200
+372,19/01/2026,,Mouse,-1.0,200
+373,2026-01-20, alexandria, Monitor ,5.0,4200
+374,21/06/2026,, Keyboard ,5.0,350
+375,10/03/2026, alexandria,Headset,,650
+376,2026-06-19,, Keyboard ,3.0,350
+377,08/01/2026, alexandria, Mouse ,-1.0,200
+378,31/03/2026,giza, Mouse ,3.0,200
+379,2026-07-25,CAIRO,Keyboard,4.0,350
+380,2026-05-08, alexandria,monitor,2.0,4200
+381,17/05/2026, alexandria, Headset ,-1.0,650
+382,14/05/2026,Alexandria,Keyboard,-1.0,350
+383,27/08/2026,CAIRO,keyboard,-1.0,350
+384,2026-12-20, alexandria,monitor,5.0,4200
+385,2026-04-23,,Mouse,4.0,200
+386,01/08/2026,Alexandria,Monitor,-1.0,4200
+387,27/09/2026,Giza,Keyboard,5.0,350
+388,2026-02-01,CAIRO,Keyboard,3.0,350
+389,2026-03-01,,Headset,5.0,650
+390,29/01/2026,CAIRO, Headset ,4.0,650
+391,2026-10-16,, Headset ,,650
+392,12/01/2026, alexandria,Monitor,-1.0,4200
+393,2026-10-24,Cairo,mouse,3.0,200
+394,2026-10-05,cairo ,keyboard,1.0,350
+395,2026-07-29,CAIRO, Monitor ,-1.0,4200
+396,11/07/2026,,headset,4.0,650
+397,2026-12-16,Giza,Keyboard,2.0,350
+398,2026-09-28,Alexandria,Headset,,650
+399,02/06/2026,giza, Keyboard ,4.0,350
+400,07/05/2026,Giza,Mouse,3.0,200
+401,2026-02-27,giza, Mouse ,,200
+402,2026-05-04,cairo ,Keyboard,5.0,350
+403,2026-08-17,Alexandria, Keyboard ,1.0,350
+404,2026-08-13,Alexandria,Headset,2.0,650
+405,30/04/2026,Giza,Monitor,3.0,4200
+406,2026-12-05,giza,mouse,3.0,200
+407,2026-10-13,giza, Keyboard ,4.0,350
+408,26/06/2026,Giza, Keyboard ,4.0,350
+409,18/03/2026,giza,Headset,,650
+410,2026-05-04, alexandria, Headset ,2.0,650
+411,30/01/2026,giza, Headset ,5.0,650
+412,2026-07-18, alexandria,Mouse,3.0,200
+413,19/08/2026,cairo , Keyboard ,-1.0,350
+414,27/01/2026,giza, Mouse ,5.0,200
+415,2026-02-07,Alexandria,keyboard,2.0,350
+416,2026-06-05,Alexandria,Monitor,-1.0,4200
+417,2026-09-03,Alexandria,keyboard,2.0,350
+418,25/05/2026,, Monitor ,-1.0,4200
+419,07/06/2026,Giza, Monitor ,4.0,4200
+420,20/02/2026,Giza,Headset,3.0,650
+421,2026-07-31,Alexandria, Monitor ,2.0,4200
+422,14/05/2026, alexandria,Keyboard,2.0,350
+423,28/04/2026,Alexandria,monitor,5.0,4200
+424,12/05/2026,,monitor,2.0,4200
+425,2026-03-28,,Monitor,5.0,4200
+426,2026-09-26,cairo , Keyboard ,1.0,350
+427,2026-07-31,Alexandria,Keyboard,-1.0,350
+428,2026-01-05,,mouse,1.0,200
+429,04/12/2026,Cairo,Headset,5.0,650
+430,2026-01-07, alexandria, Headset ,3.0,650
+431,15/09/2026,CAIRO,Keyboard,1.0,350
+432,2026-05-04, alexandria,mouse,3.0,200
+433,10/02/2026,giza,headset,5.0,650
+434,2026-12-23, alexandria, Mouse ,,200
+435,2026-12-01,cairo ,keyboard,4.0,350
+436,10/10/2026,Cairo, Headset ,1.0,650
+437,12/02/2026,giza, Mouse ,,200
+438,2026-10-17,Cairo,Monitor,2.0,4200
+439,2026-05-19,cairo , Headset ,3.0,650
+440,02/04/2026,Cairo,Keyboard,5.0,350
+441,31/12/2026,cairo ,mouse,2.0,200
+442,18/10/2026,Giza,mouse,,200
+443,2026-12-19,Giza,Mouse,1.0,200
+444,2026-04-29,Giza, Headset ,,650
+445,2026-06-17, alexandria,headset,4.0,650
+446,02/07/2026,giza,Mouse,-1.0,200
+447,13/02/2026,Alexandria, Headset ,1.0,650
+448,2026-05-18,giza, Keyboard ,,350
+449,19/07/2026,Giza,Mouse,1.0,200
+450,07/06/2026,Giza,keyboard,1.0,350
+451,2026-02-14,giza,mouse,5.0,200
+452,2026-02-22,cairo ,headset,5.0,650
+453,02/11/2026,giza,Keyboard,3.0,350
+454,2026-07-18,Alexandria, Headset ,5.0,650
+455,17/12/2026,CAIRO,Mouse,3.0,200
+456,18/05/2026,CAIRO,Monitor,2.0,4200
+457,22/05/2026, alexandria,headset,,650
+458,04/07/2026,Alexandria, Keyboard ,-1.0,350
+459,2026-11-01,,Headset,2.0,650
+460,04/01/2026,Giza, Monitor ,4.0,4200
+461,14/08/2026,giza, Monitor ,5.0,4200
+462,03/06/2026,Alexandria,mouse,3.0,200
+463,23/07/2026, alexandria, Mouse ,-1.0,200
+464,2026-10-22,Giza,headset,3.0,650
+465,2026-07-06,Alexandria, Headset ,5.0,650
+466,2026-12-16,, Mouse ,2.0,200
+467,2026-05-30,giza, Headset ,4.0,650
+468,21/11/2026,Alexandria,mouse,-1.0,200
+469,05/08/2026,cairo ,mouse,5.0,200
+470,26/10/2026,giza, Headset ,1.0,650
+471,2026-12-26,cairo ,Monitor,-1.0,4200
+472,2026-03-27,giza,monitor,,4200
+473,2026-02-24,cairo ,headset,2.0,650
+474,17/08/2026,giza,mouse,,200
+475,2026-06-26,,Mouse,3.0,200
+476,2026-02-13,CAIRO,headset,3.0,650
+477,2026-08-22,,monitor,4.0,4200
+478,13/08/2026,Giza,Keyboard,3.0,350
+479,2026-12-30,Cairo,keyboard,-1.0,350
+480,2026-12-13,Alexandria, Keyboard ,2.0,350
+481,19/06/2026,,Mouse,,200
+482,2026-11-19,CAIRO, Headset ,-1.0,650
+483,2026-07-22,Alexandria,headset,5.0,650
+484,2026-07-19,Alexandria,Headset,3.0,650
+485,2026-10-23,CAIRO,keyboard,3.0,350
+486,2026-08-23, alexandria, Mouse ,,200
+487,28/09/2026,giza, Headset ,4.0,650
+488,28/06/2026,, Keyboard ,2.0,350
+489,2026-11-11,CAIRO,monitor,1.0,4200
+490,2026-06-06,CAIRO,mouse,-1.0,200
+491,19/09/2026,giza, Mouse ,2.0,200
+492,2026-08-05,, Headset ,5.0,650
+493,2026-10-12,,mouse,2.0,200
+494,11/06/2026,Cairo,mouse,1.0,200
+495,2026-03-11,giza, Headset ,5.0,650
+496,29/07/2026,giza, Headset ,,650
+497,2026-09-08,cairo , Headset ,1.0,650
+498,2026-05-30, alexandria,Mouse,5.0,200
+499,28/03/2026,, Monitor ,5.0,4200
+500,2026-10-21, alexandria, Keyboard ,,350
+188,2026-11-18,Cairo,mouse,,200
+278,15/09/2026,Alexandria,headset,1.0,650
+422,14/05/2026, alexandria,Keyboard,2.0,350
+388,2026-02-01,CAIRO,Keyboard,3.0,350
+22,2026-12-15, alexandria, Keyboard ,3.0,350
+390,29/01/2026,CAIRO, Headset ,4.0,650
+369,01/12/2026,, Headset ,2.0,650
+226,2026-04-25,Giza, Headset ,3.0,650
+280,2026-03-16,Cairo,monitor,,4200
+112,2026-12-17,Cairo,monitor,5.0,4200
+218,2026-02-20,Alexandria,headset,4.0,650
+53,17/09/2026,CAIRO,mouse,1.0,200
+377,08/01/2026, alexandria, Mouse ,-1.0,200
+425,2026-03-28,,Monitor,5.0,4200
+335,12/11/2026,Alexandria,Headset,,650
+385,2026-04-23,,Mouse,4.0,200
+127,2026-06-11,CAIRO,Mouse,2.0,200
+153,28/05/2026,Cairo,headset,1.0,650
+448,2026-05-18,giza, Keyboard ,,350
+17,2026-05-16,Alexandria, Mouse ,5.0,200
+231,2026-02-16,giza,keyboard,4.0,350
+135,2026-02-13,cairo , Monitor ,,4200
+179,2026-11-14,, Headset ,2.0,650
+442,18/10/2026,Giza,mouse,,200
+419,07/06/2026,Giza, Monitor ,4.0,4200

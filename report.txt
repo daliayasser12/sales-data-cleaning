@@ -1,0 +1,18 @@
+Raw rows: 525
+Duplicates removed: 25
+Rejected (bad quantity): 153
+Clean rows: 347
+
+Sales by city (EGP):
+city
+Cairo         528300
+Giza          479300
+Alexandria    369000
+Unknown       210550
+
+Sales by product (EGP):
+product
+Monitor     1281000
+Headset      165750
+Keyboard      93800
+Mouse         46600
